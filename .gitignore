@@ -1,0 +1,11 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# Maven
+target/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
